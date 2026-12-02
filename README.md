@@ -7,6 +7,11 @@ puts all of it on one compact panel instead.
 ![FS25](https://img.shields.io/badge/FS25-mod-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+[![Download latest](https://img.shields.io/badge/download-latest_release-blueviolet)](https://github.com/grantdv/FS25_ZildosAnimalPanel/releases/latest)
+
+## [**Download the latest release**](https://github.com/grantdv/FS25_ZildosAnimalPanel/releases/latest)
+
+Direct link to the mod file: **[FS25_ZildosAnimalPanel.zip](https://github.com/grantdv/FS25_ZildosAnimalPanel/releases/latest/download/FS25_ZildosAnimalPanel.zip)**
 
 ## What it shows
 
@@ -42,7 +47,8 @@ Position and size are remembered between sessions.
 
 ## Install
 
-Drop `FS25_ZildosAnimalPanel.zip` into your mods folder:
+Grab **[FS25_ZildosAnimalPanel.zip](https://github.com/grantdv/FS25_ZildosAnimalPanel/releases/latest/download/FS25_ZildosAnimalPanel.zip)**
+(the link always points at the newest version) and drop it into your mods folder:
 
 - **macOS:** `~/Library/Application Support/FarmingSimulator2025/mods/`
 - **Windows:** `%APPDATA%\FarmingSimulator2025\mods\`
