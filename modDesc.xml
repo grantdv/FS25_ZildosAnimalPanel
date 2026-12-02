@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="105">
+   <author>Zildo</author>
+   <version>1.0.0.0</version>
+   <title>
+        <en>Zildo's Animal Panel</en>
+   </title>
+   <description>
+<en><![CDATA[An on-screen herd dashboard that the base game doesn't give you: one compact,
+movable panel showing every barn at a glance.
+
+Per barn:
+  - name (honors your in-game barn renames)
+  - head count, live
+  - days of feed left, color-coded (green / yellow / red)
+  - output storage with percent of full: milk, slurry, manure
+  - production rates (milk, eggs, goat milk, wool, slurry) - recomputed
+    from the current herd, so they change the moment animals change
+
+Plus a big red banner when any barn drops to 1 day of feed or less, so you
+can stop memorizing barn menus.
+
+Everything is read live from the engine's own husbandry APIs - the same
+numbers the game's barn info screens show. No savegame access, no config
+files to edit, nothing touches your farm.
+
+Panel customization:
+  - click the '...' gear on the panel to enter edit mode
+  - drag it anywhere, drag the blue corner tab to resize (60%-160%)
+  - click the gear again to finish; position and size are remembered
+
+Works with vanilla and animal-overhaul mods (tested with larger barns and
+custom livestock). If the NX Feed Calculator mod happens to be installed its
+figures are used for exact parity, but it is never required - zero
+dependencies.
+]]></en>
+   </description>
+   <iconFilename>icon_panel.png</iconFilename>
+   <multiplayer supported="true"/>
+   <extraSourceFiles>
+      <sourceFile filename="animalpanel.lua"/>
+   </extraSourceFiles>
+</modDesc>
