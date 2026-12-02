@@ -33,10 +33,10 @@ The panel appears on the left side of the screen once you're loaded into a farm.
 
 **Customizing position and size:**
 
-1. Click the **`...`** gear in the panel's corner to enter edit mode
+1. Click the **`...`** button in the panel's corner to enter edit mode
 2. **Drag** the panel anywhere
 3. **Drag the blue corner tab** to resize (60%–160%)
-4. Click the gear again to finish
+4. Click the `...` button again to finish
 
 Position and size are remembered between sessions.
 

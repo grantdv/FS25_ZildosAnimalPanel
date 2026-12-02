@@ -1,4 +1,4 @@
--- Zildo's Animal Panel v1.0.0
+-- Zildo's Animal Panel v1.0.1
 --
 -- Standalone on-screen herd dashboard for Farming Simulator 25.
 -- ZERO DEPENDENCIES: works with vanilla and animal-overhaul mods. If the NX
@@ -9,7 +9,7 @@
 -- left, output storage with percent-of-full (milk, slurry, manure), and
 -- herd-live production rates (milk, eggs, goat milk, wool, slurry). A red
 -- banner warns when any barn drops to <=1 day of feed. The panel is movable
--- and resizable via an on-screen edit mode (the '...' gear), and position and
+-- and resizable via an on-screen edit mode (the '...' button), and position and
 -- size persist across sessions.
 --
 -- Every figure is read live from the engine's own husbandry APIs -- the same
@@ -584,7 +584,7 @@ end
 local panelX, panelY = 0.015, 0.800
 local fontScale = 1.0
 local panelRect = nil
-local gearRect = nil
+local dotsRect = nil
 local gripRect = nil
 local resizing = false
 local resizeStartX, resizeStartY, resizeStartScale = 0, 0, 1
@@ -631,12 +631,12 @@ local function drawFarmPanel()
 				0.5, 1.0, 0.62, 0.15, 0.9)
 		end
 		drawFilledRectRound(bx, by, bw, bh, 0.5, 0.05, 0.07, 0.05, 0.62)
-		-- settings gear button, top-right corner of the panel (ProductionWatcher
+		-- settings '...' button, top-right corner of the panel (ProductionWatcher
 		-- style: click it to enter edit mode, click again to finish)
 		local gs = 0.024 * fontScale
 		local gx = bx + bw - gs - 0.004
 		local gy = by + bh - gs - 0.004
-		gearRect = { x = gx, y = gy, w = gs, h = gs }
+		dotsRect = { x = gx, y = gy, w = gs, h = gs }
 		if moveMode then
 			drawFilledRectRound(gx, gy, gs, gs, 0.5, 1.0, 0.62, 0.15, 0.95)
 		else
@@ -854,10 +854,10 @@ hudCtl = {
 			end
 			return
 		end
-		-- the gear is the entry point: it works even before the cursor is up
-		if button == 1 and isDown and gearRect
-				and posX > gearRect.x and posX < gearRect.x + gearRect.w
-				and posY > gearRect.y and posY < gearRect.y + gearRect.h then
+		-- the '...' button is the entry point: it works even before the cursor is up
+		if button == 1 and isDown and dotsRect
+				and posX > dotsRect.x and posX < dotsRect.x + dotsRect.w
+				and posY > dotsRect.y and posY < dotsRect.y + dotsRect.h then
 			setMoveCursor(not moveMode)
 			return
 		end
@@ -944,4 +944,4 @@ if type(Mission00) == "table" and type(Mission00.loadMission00Finished) == "func
 	end
 end
 
-L("v1.0.0 loaded (standalone animal panel: barns, feed days, outputs, rates)")
+L("v1.0.1 loaded (standalone animal panel: barns, feed days, outputs, rates)")

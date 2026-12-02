@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="105">
    <author>Zildo</author>
-   <version>1.0.0.0</version>
+   <version>1.0.1.0</version>
    <title>
         <en>Zildo's Animal Panel</en>
    </title>
@@ -25,9 +25,9 @@ numbers the game's barn info screens show. No savegame access, no config
 files to edit, nothing touches your farm.
 
 Panel customization:
-  - click the '...' gear on the panel to enter edit mode
+  - click the '...' button on the panel to enter edit mode
   - drag it anywhere, drag the blue corner tab to resize (60%-160%)
-  - click the gear again to finish; position and size are remembered
+  - click the '...' button again to finish; position and size are remembered
 
 Works with vanilla and animal-overhaul mods (tested with larger barns and
 custom livestock). If the NX Feed Calculator mod happens to be installed its
